@@ -69,3 +69,13 @@ Meu nome é João Ricardo Gomes Ferreira, tenho 19 anos e sou natural da cidade 
     src="https://github-stats-extended.vercel.app/api/top-langs/?username=JonWRLD&theme=tokyonight&layout=compact&custom_title=Linguagens&langs_count=9"
   />
 </p>
+
+<br clear="left"/>
+
+---
+
+<picture align="center">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JonWRLD/JonWRLD/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JonWRLD/JonWRLD/output/github-contribution-grid-snake.svg">
+  <img align="center" alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/JonWRLD/JonWRLD/output/github-contribution-grid-snake.svg">
+</picture>
