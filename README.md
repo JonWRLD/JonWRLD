@@ -1,4 +1,4 @@
-# 👩🏻‍💻 João Ricardo Gomes Ferreira
+# 👨🏻‍💻 João Ricardo Gomes Ferreira
 
 **`Estudante de Engenharia da Computação`**
 
